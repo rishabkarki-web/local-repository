@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    height: 100vh;
+    background-color: #000;
+    color: #fff;
+    background-image:  url(the_netflix_login_background__canada__2024___by_logofeveryt_dh0w8qv-pre.jpg);
+    background-size: cover;
+    overflow-x: hidden;
+}
+
+#heading{
+    display: flex;
+    justify-content: space-around;
+    margin-right: 200px;
+    
+}
+#heading h1{
+    color: red;
+}
+
+#Signin{
+    width: 80px;
+    height: 40px;
+    border-radius: 14%;
+    background-color: red;
+    color: white;
+    border: 1px solid white;
+    margin-left: 50%;
+    cursor: pointer;
+}
+.image img{
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+.middle{
+    margin-top: 11%;
+    margin-left:30%;
+}
+.middle h1{
+    font-size: 3em;
+    /* margin-bottom: 40px; */
+}
+ #para{
+   margin-bottom: 30px;
+}
+
+#para1{
+    margin-bottom: 20px;
+}
+#signingpart #email{
+    height: 60px;
+    width: 370px;
+   
+}
+#started{
+    height: 60px;
+    width: 180px;
+    background-color: red;
+    color: white;
+    font-size: 1.3em;
+    cursor: pointer;
+}
+#center{
+    margin-top: 150px;
+    display:flex;
+    align-content: center;
+    justify-content: center;
+    
+}
+#center img{
+    height: 75px;
+    width: 85px;
+  
+}
+.sidepart{
+    height: 100px;
+    width: 450px;
+    background-color: gray;
+    padding-left: 30px;
+    padding-top: 10px;
+    margin-left: 40px;
+    border-radius: 2%;
+    transition: transform 0.3s ease;
+}
+#learn{
+    height: 40px;
+    width: 90px;
+    border: 1px solid gray;
+    margin-top: 10px;
+   
+}
+
+.sidepart:hover{
+    transform: scale(1.1);
+    border: 1px solid rgb(90, 90, 114);
+    background-color: rgb(114, 114, 148);
+}
